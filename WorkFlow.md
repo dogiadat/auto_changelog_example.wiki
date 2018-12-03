@@ -9,6 +9,7 @@
     - Chuẩn bị làm 1 issue nào đó, add label `to do` cho issue đó (hoặc kéo issue trong waffle từ cột `New` sang cột `To Do`)
     - Tạo branch mới với issue được assign tương ứng, Cách đặt tên branch:
               -  `feature/{issue_id}-ten-nhanh` đối với issue là tính năng
+
               -  `fix/{issue_id}-ten-nhanh` khi issue là bug
    (khi đó issue sẽ tự động được add label `in progress`/ tự động chuyển sang cột `In Progress` trong waffle)
 
